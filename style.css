@@ -1,0 +1,48 @@
+/* seciona todas as tegs do documento html */
+*{
+    /* Altera o espaçamento interno de uma tag */
+    padding: 0;
+    /* Altera o espaçamento externo de uam tag */
+    margin: 0;
+    /* Altera a familia da fonte */
+    font-family: arial, helvetica, sans-serif;
+}
+header{
+    /* altera a cor de fundo do elemento */
+    background-color: lime;
+   padding: 30px;
+   
+}
+/* Titúlo */
+h1{
+    /* Altera o tamanho da fonte */
+    font-size: 16px;
+}
+/* lista */
+ul{
+    /* retira os estilos da lista */
+    list-style: none;
+    display: flex;
+}
+li{
+    /* o padding altera o escapamento interno da teg */
+    padding: 10px;
+}
+a{
+    /* retira o sublinhado do texto */
+    text-decoration: none;
+    /* altera a cor da fonte */
+    color: black;
+}
+/* area de navegação */
+#navegacao{
+    display: flex;
+    /* Alinha o conteudo com um esçamento igual */
+    justify-content: space-between;
+}
+
+li:hover{
+    background-color: aqua;
+    /* border radius altera a curvatura da borda */
+    border-radius: 10px;
+}
